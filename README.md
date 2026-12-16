@@ -1,0 +1,45 @@
+# Dynamic Routing Simulation under Network Failures
+
+**Author:** Yavuz Selim Kucuk — University of Luxembourg (Bachelor Semester Project S2, 2025/26)  
+Project: Simulation and Analysis of Routing Algorithms under Dynamic Network Failures
+
+This project implements a dynamic network routing simulator and compares Link-State routing with Distance-Vector routing under topology changes.
+
+## Components
+
+- Grid, random graph and scale-free topology generators
+- Random link failures, random node failures, recoveries and burst failures
+- Link-State routing using Dijkstra shortest paths and flooding-overhead approximation
+- Distance-Vector routing using Bellman-Ford-style neighbour vector updates
+- Metrics: convergence time, control overhead, route stability, delivery ratio, routed delivery under stale tables, path stretch and runtime
+- Experiments: topology effect, failure-rate sweep, link vs node failures, update-frequency trade-off, scalability and burst failures
+
+## Planned source layout
+
+```text
+graph/
+topology/
+algorithms/
+simulation/
+experiments/
+results/
+main.py
+requirements.txt
+```
+
+## Reproduction instructions
+
+Once the original source files are uploaded, run from the project root:
+
+```bash
+pip install -r requirements.txt
+python main.py
+python experiments/run_experiments.py
+python experiments/plot_results.py
+```
+
+The experiments use fixed random seeds by default.
+
+## Repository status
+
+Private academic portfolio repository. Source code, CSV results and plots are prepared separately for upload. Publication is subject to academic sharing approval.
