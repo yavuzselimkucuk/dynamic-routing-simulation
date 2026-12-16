@@ -48,4 +48,20 @@ The experiments use fixed random seeds by default.
 
 ## Repository status
 
-Private academic portfolio repository. The original Python simulator and experiment scripts are included. The [original archived summary CSV](results/summary_results.csv) is included. Per-step CSV data and original PNG plots are pending import; the preview above is available now. Publication is subject to academic sharing approval.
+Private academic portfolio repository. The original Python simulator and experiment scripts are included. The archived CSV datasets and original PNG plots are included below. Publication is subject to academic sharing approval.
+
+<!-- bsp-archive-index -->
+## Archived results
+
+- [Summary results](results/summary_results.csv)
+- [Per-step results](results/detailed_step_results.csv)
+
+![Failure-rate sweep](results/failure_rate_delivery.png)
+
+![Scalability study](results/scalability_runtime.png)
+
+![Control overhead](results/topology_overhead.png)
+
+![Update interval](results/update_interval_path_stretch.png)
+
+![Burst failures](results/burst_failure_delivery.png)
