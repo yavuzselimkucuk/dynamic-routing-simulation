@@ -14,7 +14,7 @@ This project implements a dynamic network routing simulator and compares Link-St
 - Metrics: convergence time, control overhead, route stability, delivery ratio, routed delivery under stale tables, path stretch and runtime
 - Experiments: topology effect, failure-rate sweep, link vs node failures, update-frequency trade-off, scalability and burst failures
 
-## Planned source layout
+## Source layout
 
 ```text
 graph/
@@ -29,7 +29,7 @@ requirements.txt
 
 ## Reproduction instructions
 
-Once the original source files are uploaded, run from the project root:
+Run from the project root:
 
 ```bash
 pip install -r requirements.txt
@@ -40,6 +40,12 @@ python experiments/plot_results.py
 
 The experiments use fixed random seeds by default.
 
+## Results preview
+
+![Scalability comparison](figures/scalability.svg)
+
+[Original scalability measurements (selected CSV columns)](results/scalability-preview.csv). The figure uses the archived experiment results; it is not a new experiment.
+
 ## Repository status
 
-Private academic portfolio repository. Source code, CSV results and plots are prepared separately for upload. Publication is subject to academic sharing approval.
+Private academic portfolio repository. The original Python simulator and experiment scripts are included. The archived full CSV datasets and original PNG plots are pending import; the preview above is available now. Publication is subject to academic sharing approval.
