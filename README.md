@@ -48,4 +48,4 @@ The experiments use fixed random seeds by default.
 
 ## Repository status
 
-Private academic portfolio repository. The original Python simulator and experiment scripts are included. The archived full CSV datasets and original PNG plots are pending import; the preview above is available now. Publication is subject to academic sharing approval.
+Private academic portfolio repository. The original Python simulator and experiment scripts are included. The [original archived summary CSV](results/summary_results.csv) is included. Per-step CSV data and original PNG plots are pending import; the preview above is available now. Publication is subject to academic sharing approval.
